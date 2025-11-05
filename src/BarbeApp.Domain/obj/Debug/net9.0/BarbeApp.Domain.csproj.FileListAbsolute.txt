@@ -1,0 +1,12 @@
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\bin\Debug\net9.0\BarbeApp.Domain.deps.json
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\bin\Debug\net9.0\BarbeApp.Domain.dll
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\bin\Debug\net9.0\BarbeApp.Domain.pdb
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\obj\Debug\net9.0\BarbeApp.Domain.csproj.AssemblyReference.cache
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\obj\Debug\net9.0\BarbeApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\obj\Debug\net9.0\BarbeApp.Domain.AssemblyInfoInputs.cache
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\obj\Debug\net9.0\BarbeApp.Domain.AssemblyInfo.cs
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\obj\Debug\net9.0\BarbeApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\obj\Debug\net9.0\BarbeApp.Domain.dll
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\obj\Debug\net9.0\refint\BarbeApp.Domain.dll
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\obj\Debug\net9.0\BarbeApp.Domain.pdb
+C:\Users\Ramon Borges\Desktop\BarberApp\src\BarbeApp.Domain\obj\Debug\net9.0\ref\BarbeApp.Domain.dll

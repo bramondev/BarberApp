@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "s65Eq7nm6p10fTAiQLo93hPpdn/jUe7YXYtqiTfu3uk=",
+  "Source": "BarbeApp.Api",
+  "BasePath": "_content/BarbeApp.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

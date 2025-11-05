@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:BarbeApp.Mobile.ViewModels"
+             x:Class="BarbeApp.Mobile.Views.LoginPage"
+             Title="{Binding Title}"
+             Shell.NavBarIsVisible="False">
+
+    <ContentPage.BindingContext>
+        <viewmodels:LoginViewModel />
+    </ContentPage.BindingContext>
+
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+
+        <Label Text="Acesse sua conta BarbeApp" FontSize="Title" HorizontalOptions="Center" />
+
+        <Entry Placeholder="Email" Text="{Binding Email}" Keyboard="Email" />
+        <Entry Placeholder="Senha" Text="{Binding Password}" IsPassword="True" />
+
+        <Button Text="ENTRAR" 
+                Command="{Binding PerformLoginCommand}" 
+                IsEnabled="{Binding IsNotBusy}"
+                Style="{StaticResource PrimaryButton}" />
+
+        <HorizontalStackLayout HorizontalOptions="Center" Spacing="5">
+            <Label Text="Não tem conta?" VerticalOptions="Center" />
+            <Button Text="Criar Conta" 
+                    Command="{Binding GoToRegisterCommand}" 
+                    StyleClass="TextButton" />
+        </HorizontalStackLayout>
+
+        <ActivityIndicator IsRunning="{Binding IsBusy}" Color="{StaticResource Primary}" />
+
+    </VerticalStackLayout>
+</ContentPage>

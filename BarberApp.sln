@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{21EC3D70-7865-4B44-8186-6A32C3B7077A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarbeApp.Domain", "src\BarbeApp.Domain\BarbeApp.Domain.csproj", "{4410C4EA-BA15-4624-8308-B3D0523F4482}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarbeApp.Application", "src\BarbeApp.Application\BarbeApp.Application.csproj", "{088EFA72-EBA7-44D5-B285-F2863E1C2921}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarbeApp.Infrastructure", "src\BarbeApp.Infrastructure\BarbeApp.Infrastructure.csproj", "{2BB917F3-9D56-424B-899D-7F640EA16F3C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarbeApp.Mobile", "src\BarbeApp.Mobile\BarbeApp.Mobile.csproj", "{3C974689-F020-49BD-836F-FCE9C81DE37D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BarbeApp.Api", "src\BarbeApp.Api\BarbeApp.Api.csproj", "{BC64B6D0-791B-48EE-9A8B-3E037B1CFD34}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4410C4EA-BA15-4624-8308-B3D0523F4482}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4410C4EA-BA15-4624-8308-B3D0523F4482}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4410C4EA-BA15-4624-8308-B3D0523F4482}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4410C4EA-BA15-4624-8308-B3D0523F4482}.Release|Any CPU.Build.0 = Release|Any CPU
+		{088EFA72-EBA7-44D5-B285-F2863E1C2921}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{088EFA72-EBA7-44D5-B285-F2863E1C2921}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{088EFA72-EBA7-44D5-B285-F2863E1C2921}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{088EFA72-EBA7-44D5-B285-F2863E1C2921}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2BB917F3-9D56-424B-899D-7F640EA16F3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BB917F3-9D56-424B-899D-7F640EA16F3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BB917F3-9D56-424B-899D-7F640EA16F3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BB917F3-9D56-424B-899D-7F640EA16F3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C974689-F020-49BD-836F-FCE9C81DE37D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C974689-F020-49BD-836F-FCE9C81DE37D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C974689-F020-49BD-836F-FCE9C81DE37D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C974689-F020-49BD-836F-FCE9C81DE37D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC64B6D0-791B-48EE-9A8B-3E037B1CFD34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC64B6D0-791B-48EE-9A8B-3E037B1CFD34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC64B6D0-791B-48EE-9A8B-3E037B1CFD34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC64B6D0-791B-48EE-9A8B-3E037B1CFD34}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4410C4EA-BA15-4624-8308-B3D0523F4482} = {21EC3D70-7865-4B44-8186-6A32C3B7077A}
+		{088EFA72-EBA7-44D5-B285-F2863E1C2921} = {21EC3D70-7865-4B44-8186-6A32C3B7077A}
+		{2BB917F3-9D56-424B-899D-7F640EA16F3C} = {21EC3D70-7865-4B44-8186-6A32C3B7077A}
+		{3C974689-F020-49BD-836F-FCE9C81DE37D} = {21EC3D70-7865-4B44-8186-6A32C3B7077A}
+		{BC64B6D0-791B-48EE-9A8B-3E037B1CFD34} = {21EC3D70-7865-4B44-8186-6A32C3B7077A}
+	EndGlobalSection
+EndGlobal
